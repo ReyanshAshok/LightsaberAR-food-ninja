@@ -156,7 +156,7 @@ def draw_lightsaber_hilt(surface, pos, angle, handedness):
     # Base hilt (dark metallic outer body)
     pygame.draw.line(surface, (70, 70, 70), pos, (end_x, end_y), hilt_width)
     
-    # Inner metallic highlight (to fake gradient)
+    # Inner metallic highlight (to fake gradient)   
     pygame.draw.line(surface, (160, 160, 160), pos, (end_x, end_y), int(hilt_width * 0.4))
     
     # Grip section (black band near bottom)
